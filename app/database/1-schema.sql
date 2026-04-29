@@ -7,6 +7,7 @@ DROP TABLE IF EXISTS cliente CASCADE;
 DROP TABLE IF EXISTS empleado CASCADE;
 DROP TABLE IF EXISTS proveedor CASCADE;
 DROP TABLE IF EXISTS categoria CASCADE;
+DROP TABLE IF EXISTS usuario CASCADE;
 
 CREATE TABLE categoria (
     id SERIAL PRIMARY KEY,
@@ -38,6 +39,15 @@ CREATE TABLE cliente (
 CREATE TABLE empleado (
     id SERIAL PRIMARY KEY,
     nombre VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE usuario (
+    id SERIAL PRIMARY KEY,
+    correo VARCHAR(100) NOT NULL UNIQUE,
+    password VARCHAR(100) NOT NULL,
+    rol VARCHAR(20) NOT NULL,
+    id_empleado INTEGER NOT NULL,
+    FOREIGN KEY (id_empleado) REFERENCES empleado(id)
 );
 
 CREATE TABLE venta (

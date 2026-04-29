@@ -107,31 +107,19 @@ INSERT INTO cliente (nombre) VALUES
 ('Lucía Vargas');
 
 INSERT INTO empleado (nombre) VALUES
+('Administrador'),
 ('Empleado 1'),
 ('Empleado 2'),
 ('Empleado 3'),
-('Empleado 4'),
-('Empleado 5'),
-('Empleado 6'),
-('Empleado 7'),
-('Empleado 8'),
-('Empleado 9'),
-('Empleado 10'),
-('Empleado 11'),
-('Empleado 12'),
-('Empleado 13'),
-('Empleado 14'),
-('Empleado 15'),
-('Empleado 16'),
-('Empleado 17'),
-('Empleado 18'),
-('Empleado 19'),
-('Empleado 20'),
-('Empleado 21'),
-('Empleado 22'),
-('Empleado 23'),
-('Empleado 24'),
-('Empleado 25');
+('Empleado 4');
+
+INSERT INTO usuario (correo, password, rol, id_empleado) VALUES
+('admin@tienda.com', 'admin123', 'admin', 1),
+('empleado1@tienda.com', 'empleado123', 'empleado', 2),
+('empleado2@tienda.com', 'empleado123', 'empleado', 3),
+('empleado3@tienda.com', 'empleado123', 'empleado', 4),
+('empleado4@tienda.com', 'empleado123', 'empleado', 5);
+
 
 INSERT INTO compra (id_proveedor, fecha, total) VALUES
 (1, '2026-04-01 08:00:00', 250.00),
