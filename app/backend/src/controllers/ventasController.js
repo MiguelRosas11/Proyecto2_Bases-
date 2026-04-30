@@ -4,14 +4,41 @@ export const crearVenta = async (req, res) => {
   const client = await pool.connect();
 
   try {
-    const { id_cliente, productos } = req.body;
+    const { nit, productos } = req.body;
     const id_empleado = req.usuario.id_empleado;
 
-    if (!id_cliente || !productos || productos.length === 0) {
+    if (!productos || productos.length === 0) {
       return res.status(400).json({ message: 'Datos incompletos para crear la venta' });
     }
 
     await client.query('BEGIN');
+
+    let id_cliente = 1;
+    const nitLimpio = nit?.trim();
+
+    if (nitLimpio) {
+      if (nitLimpio.length < 6) {
+        throw new Error('El NIT debe tener al menos 6 caracteres');
+      }
+
+      const clienteExistente = await client.query(
+        'SELECT id FROM cliente WHERE nit = $1',
+        [nitLimpio]
+      );
+
+      if (clienteExistente.rows.length > 0) {
+        id_cliente = clienteExistente.rows[0].id;
+      } else {
+        const nuevoCliente = await client.query(
+          `INSERT INTO cliente (nombre, nit)
+           VALUES ($1, $2)
+           RETURNING id`,
+          [`Cliente NIT ${nitLimpio}`, nitLimpio]
+        );
+
+        id_cliente = nuevoCliente.rows[0].id;
+      }
+    }
 
     let total = 0;
 
@@ -95,6 +122,7 @@ export const obtenerVentas = async (req, res) => {
         v.fecha,
         v.total,
         c.nombre AS cliente,
+        c.nit,
         e.nombre AS empleado
       FROM venta v
       JOIN cliente c ON v.id_cliente = c.id

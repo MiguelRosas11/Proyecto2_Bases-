@@ -7,7 +7,10 @@ export const obtenerProductos = async (req, res) => {
         p.id,
         p.nombre,
         p.precio_venta,
+        p.precio_compra,
         p.stock,
+        p.id_categoria,
+        p.id_proveedor,
         c.nombre AS categoria,
         pr.nombre AS proveedor
       FROM producto p

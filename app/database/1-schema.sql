@@ -33,7 +33,8 @@ CREATE TABLE producto (
 
 CREATE TABLE cliente (
     id SERIAL PRIMARY KEY,
-    nombre VARCHAR(100) NOT NULL
+    nombre VARCHAR(100) NOT NULL,
+    nit VARCHAR(20) NOT NULL
 );
 
 CREATE TABLE empleado (
