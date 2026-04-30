@@ -743,3 +743,32 @@
     gap: 18px;
   }
 }
+
+.nit-sale-box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 220px;
+}
+
+.nit-sale-box label {
+  font-weight: 600;
+  color: #374151;
+}
+
+.nit-sale-box input {
+  height: 44px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 0 14px;
+  font-size: 15px;
+  background: #f9fafb;
+  transition: 0.2s;
+}
+
+.nit-sale-box input:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}

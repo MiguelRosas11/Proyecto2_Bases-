@@ -1,9 +1,11 @@
 import { useState } from 'react';
 import { fetchAPI } from '../api/api';
+import '../styles/auth.css';
 
 export default function Login() {
   const [correo, setCorreo] = useState('');
   const [password, setPassword] = useState('');
+  const [error, setError] = useState('');
 
   const handleLogin = async (e) => {
     e.preventDefault();
@@ -18,32 +20,57 @@ export default function Login() {
       localStorage.setItem('usuario', JSON.stringify(data.usuario));
 
       window.location.href = '/dashboard';
-    } catch (error) {
-      alert(error.message);
+    } catch (err) {
+      setError(err.message);
     }
   };
 
   return (
-    <div style={{ padding: '2rem' }}>
-      <h2>Login</h2>
+    <div className="login-page">
+      <div className="login-card">
 
-      <form onSubmit={handleLogin}>
-        <input
-          type="email"
-          placeholder="Correo"
-          value={correo}
-          onChange={(e) => setCorreo(e.target.value)}
-        />
+        <div className="login-header">
+          <h1>TiendaFlow</h1>
+          <p>Inicia sesión para continuar</p>
+        </div>
 
-        <input
-          type="password"
-          placeholder="Password"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-        />
+        {error && <div className="login-error">{error}</div>}
 
-        <button type="submit">Entrar</button>
-      </form>
+        <form className="login-form" onSubmit={handleLogin}>
+
+          <div className="form-group">
+            <label>Correo</label>
+            <input
+              type="email"
+              placeholder="admin@tienda.com"
+              value={correo}
+              onChange={(e) => setCorreo(e.target.value)}
+              required
+            />
+          </div>
+
+          <div className="form-group">
+            <label>Contraseña</label>
+            <input
+              type="password"
+              placeholder="********"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              required
+            />
+          </div>
+
+          <button className="primary-button" type="submit">
+            Entrar
+          </button>
+
+        </form>
+
+        <div className="login-footer">
+          Sistema de gestión de tienda
+        </div>
+
+      </div>
     </div>
   );
 }
