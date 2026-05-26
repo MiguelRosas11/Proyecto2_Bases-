@@ -1,10 +1,11 @@
 import { Navigate } from 'react-router-dom';
+import { rutaInicialPorRol } from '../utils/roles';
 
-export default function ProtectedRoute({ children, soloAdmin = false }) {
+export default function ProtectedRoute({ children, roles = [] }) {
   const token = localStorage.getItem('token');
   const usuarioGuardado = localStorage.getItem('usuario');
 
-  let usuario = null;
+  let usuario;
 
   try {
     usuario = usuarioGuardado ? JSON.parse(usuarioGuardado) : null;
@@ -17,8 +18,8 @@ export default function ProtectedRoute({ children, soloAdmin = false }) {
     return <Navigate to="/" replace />;
   }
 
-  if (soloAdmin && usuario.rol !== 'admin') {
-    return <Navigate to="/dashboard" replace />;
+  if (roles.length > 0 && !roles.includes(usuario.rol)) {
+    return <Navigate to={rutaInicialPorRol(usuario.rol)} replace />;
   }
 
   return children;

@@ -9,16 +9,12 @@ import Reportes from './pages/Reportes';
 import './styles/layout.css';
 import './styles/pages.css';
 
-
-
 import ProtectedRoute from './components/ProtectedRoute';
 import AppLayout from './components/AppLayout';
 
-import './styles/layout.css';
-
-function ProtectedPage({ children }) {
+function ProtectedPage({ children, roles }) {
   return (
-    <ProtectedRoute>
+    <ProtectedRoute roles={roles}>
       <AppLayout>{children}</AppLayout>
     </ProtectedRoute>
   );
@@ -30,20 +26,20 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Login />} />
 
-        <Route path="/dashboard" element={<ProtectedPage><Dashboard /></ProtectedPage>} />
-        <Route path="/productos" element={<ProtectedPage><Productos /></ProtectedPage>} />
-        <Route path="/ventas" element={<ProtectedPage><Ventas /></ProtectedPage>} />
+        <Route path="/dashboard" element={<ProtectedPage roles={['admin', 'gerente']}><Dashboard /></ProtectedPage>} />
+        <Route path="/productos" element={<ProtectedPage roles={['admin', 'vendedor', 'bodeguero', 'gerente']}><Productos /></ProtectedPage>} />
+        <Route path="/ventas" element={<ProtectedPage roles={['admin', 'vendedor']}><Ventas /></ProtectedPage>} />
         <Route
           path="/compras"
           element={
-            <ProtectedRoute soloAdmin>
+            <ProtectedRoute roles={['admin', 'bodeguero']}>
               <AppLayout>
                 <Compras />
               </AppLayout>
             </ProtectedRoute>
           }
         />
-        <Route path="/reportes" element={<ProtectedPage><Reportes /></ProtectedPage>} />
+        <Route path="/reportes" element={<ProtectedPage roles={['admin', 'auditor', 'gerente']}><Reportes /></ProtectedPage>} />
       </Routes>
     </BrowserRouter>
   );

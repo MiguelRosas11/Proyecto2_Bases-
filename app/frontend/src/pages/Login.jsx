@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { fetchAPI } from '../api/api';
+import { rutaInicialPorRol } from '../utils/roles';
 import '../styles/auth.css';
 
 export default function Login() {
@@ -19,7 +20,7 @@ export default function Login() {
       localStorage.setItem('token', data.token);
       localStorage.setItem('usuario', JSON.stringify(data.usuario));
 
-      window.location.href = '/dashboard';
+      window.location.href = rutaInicialPorRol(data.usuario.rol);
     } catch (err) {
       setError(err.message);
     }
