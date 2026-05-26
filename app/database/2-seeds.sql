@@ -115,10 +115,10 @@ INSERT INTO empleado (nombre) VALUES
 
 INSERT INTO usuario (correo, password, rol, id_empleado) VALUES
 ('admin@tienda.com', 'admin123', 'admin', 1),
-('empleado1@tienda.com', 'empleado123', 'empleado', 2),
-('empleado2@tienda.com', 'empleado123', 'empleado', 3),
-('empleado3@tienda.com', 'empleado123', 'empleado', 4),
-('empleado4@tienda.com', 'empleado123', 'empleado', 5);
+('vendedor@tienda.com', 'vendedor123', 'vendedor', 2),
+('bodeguero@tienda.com', 'bodeguero123', 'bodeguero', 3),
+('auditor@tienda.com', 'auditor123', 'auditor', 4),
+('gerente@tienda.com', 'gerente123', 'gerente', 5);
 
 
 INSERT INTO compra (id_proveedor, fecha, total) VALUES
