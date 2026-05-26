@@ -41,7 +41,7 @@
   background: #fff;
   border: 1px solid var(--border);
   border-left: 6px solid var(--primary);
-  border-radius: 18px;
+  border-radius: 8px;
   padding: 24px;
   box-shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
 }
@@ -83,7 +83,7 @@
   width: 100%;
   height: 46px;
   border: 1px solid #d1d5db;
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 0 14px;
   background: #fff;
   color: var(--dark);
@@ -101,7 +101,7 @@
 ========================= */
 .subtotal-box {
   height: 46px;
-  border-radius: 12px;
+  border-radius: 8px;
   background: #fff7cc;
   border: 1px solid #fde68a;
   display: flex;
@@ -134,7 +134,7 @@
   background: var(--secondary);
   color: #fff;
   border: none;
-  border-radius: 14px;
+  border-radius: 8px;
   padding: 14px 24px;
   cursor: pointer;
   font-weight: 700;
@@ -148,7 +148,7 @@
   background: #fee2e2;
   color: #991b1b;
   border: none;
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 10px 14px;
   cursor: pointer;
 }
@@ -156,7 +156,7 @@
 .add-card-button {
   width: 54px;
   height: 54px;
-  border-radius: 50%;
+  border-radius: 8px;
   border: none;
   background: var(--primary);
   color: var(--dark);
@@ -176,7 +176,7 @@
 .total-card {
   background: #fff;
   border: 1px solid var(--border);
-  border-radius: 18px;
+  border-radius: 8px;
   padding: 22px;
   display: flex;
   justify-content: space-between;
@@ -197,14 +197,14 @@
 ========================= */
 .message {
   padding: 14px 18px;
-  border-radius: 14px;
+  border-radius: 8px;
   background: #eef2ff;
   color: #3730a3;
 }
 
 .error-message {
   padding: 14px 18px;
-  border-radius: 14px;
+  border-radius: 8px;
   background: #fee2e2;
   color: #991b1b;
   font-weight: 700;
@@ -221,7 +221,7 @@
   background: #fff;
   border: 1px solid var(--border);
   border-left: 6px solid var(--primary);
-  border-radius: 18px;
+  border-radius: 8px;
   padding: 22px;
   margin: 24px 0;
   box-shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
@@ -237,7 +237,7 @@
 .summary-box {
   background: #fff;
   border: 1px solid var(--border);
-  border-radius: 18px;
+  border-radius: 8px;
   padding: 20px;
   box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
 }
@@ -266,7 +266,7 @@
   background: #fff;
   border: 1px solid var(--border);
   border-left: 6px solid var(--primary);
-  border-radius: 18px;
+  border-radius: 8px;
   padding: 22px;
   box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
 }
@@ -286,7 +286,7 @@
   background: #dbeafe;
   color: var(--secondary-dark);
   padding: 5px 12px;
-  border-radius: 999px;
+  border-radius: 8px;
   font-size: 13px;
   font-weight: 700;
 }
@@ -330,7 +330,7 @@
   background: var(--secondary);
   color: white;
   border: none;
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 10px 16px;
   font-weight: 700;
 }
@@ -386,7 +386,7 @@
 .dashboard-hero {
   background: linear-gradient(135deg, #facc15, #fde68a);
   border: 1px solid #f3d35b;
-  border-radius: 22px;
+  border-radius: 8px;
   padding: 28px;
   margin-bottom: 24px;
   display: flex;
@@ -418,7 +418,7 @@
   background: #ffffff;
   border: 1px solid var(--border);
   border-left: 6px solid var(--primary);
-  border-radius: 18px;
+  border-radius: 8px;
   padding: 22px;
   box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
 }
@@ -458,7 +458,7 @@
 .dashboard-panel {
   background: #ffffff;
   border: 1px solid var(--border);
-  border-radius: 18px;
+  border-radius: 8px;
   padding: 22px;
   box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
 }
@@ -497,7 +497,7 @@
   gap: 14px;
   border: 1px solid var(--border);
   background: #fafafa;
-  border-radius: 14px;
+  border-radius: 8px;
   padding: 14px;
 }
 
@@ -526,7 +526,7 @@
 
 .best-product {
   border: 1px solid var(--border);
-  border-radius: 16px;
+  border-radius: 8px;
   padding: 18px;
   background: #f8fafc;
 }
@@ -604,7 +604,7 @@
 .report-panel {
   background: #fff;
   border: 1px solid var(--border);
-  border-radius: 18px;
+  border-radius: 8px;
   padding: 22px;
   box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
 }
@@ -617,7 +617,7 @@
   height: 260px;
   background: #f8fafc;
   border: 1px solid var(--border);
-  border-radius: 16px;
+  border-radius: 8px;
   padding: 18px;
 }
 
@@ -672,14 +672,14 @@
 .bar-track {
   height: 12px;
   background: #e5e7eb;
-  border-radius: 999px;
+  border-radius: 8px;
   overflow: hidden;
 }
 
 .bar-fill {
   height: 100%;
   background: var(--primary);
-  border-radius: 999px;
+  border-radius: 8px;
 }
 
 .report-table-wrapper {
@@ -708,7 +708,7 @@
 .tag-buy {
   display: inline-block;
   padding: 5px 10px;
-  border-radius: 999px;
+  border-radius: 8px;
   font-size: 13px;
   font-weight: 700;
   text-transform: capitalize;
@@ -759,7 +759,7 @@
 .nit-sale-box input {
   height: 44px;
   border: 1px solid #d1d5db;
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 0 14px;
   font-size: 15px;
   background: #f9fafb;
@@ -772,3 +772,147 @@
   background: #ffffff;
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
+
+/* Visual polish */
+:root {
+  --primary: #f7c948;
+  --primary-dark: #d69e2e;
+  --secondary: #2563eb;
+  --secondary-dark: #1e40af;
+  --dark: #0f172a;
+  --muted: #64748b;
+  --border: #dbe3ee;
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+}
+
+.page {
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.page-header,
+.report-header,
+.dashboard-hero {
+  margin-bottom: 22px;
+}
+
+.page-header h1,
+.dashboard-hero h1 {
+  letter-spacing: 0;
+}
+
+.page-header p,
+.dashboard-hero p,
+.panel-header p {
+  max-width: 760px;
+  line-height: 1.55;
+}
+
+.dashboard-hero {
+  background:
+    linear-gradient(135deg, rgba(247, 201, 72, 0.82), rgba(255, 255, 255, 0.72)),
+    linear-gradient(90deg, #f8fafc, #eef6ff);
+  border-radius: 8px;
+}
+
+.sale-card,
+.filters-card,
+.summary-box,
+.product-card,
+.total-card,
+.dashboard-card,
+.dashboard-panel,
+.report-panel,
+.best-product,
+.line-chart,
+.movement-row,
+.mini-row,
+.subtotal-box,
+.message,
+.error-message {
+  border-radius: 8px;
+}
+
+.sale-card,
+.filters-card,
+.product-card,
+.dashboard-card,
+.dashboard-panel,
+.report-panel,
+.summary-box,
+.total-card {
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.07);
+}
+
+.sale-card,
+.filters-card,
+.product-card,
+.dashboard-card {
+  border-left-width: 4px;
+}
+
+.form-group input,
+.form-group select,
+.nit-sale-box input {
+  border-radius: 8px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.primary-button,
+.danger-button,
+.pagination button {
+  border-radius: 8px;
+}
+
+.primary-button {
+  box-shadow: 0 12px 22px rgba(37, 99, 235, 0.18);
+}
+
+.danger-button {
+  border: 1px solid #fecaca;
+}
+
+.add-card-button {
+  border-radius: 8px;
+  box-shadow: 0 12px 24px rgba(214, 158, 46, 0.22);
+}
+
+.summary-box strong,
+.dashboard-card h2,
+.total-card h2 {
+  letter-spacing: 0;
+}
+
+.category-pill,
+.tag-sale,
+.tag-buy {
+  border-radius: 8px;
+}
+
+.report-table {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.report-table th {
+  background: #eff6ff;
+}
+
+.bar-fill {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+}
+
+@media (max-width: 900px) {
+  .total-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .nit-sale-box {
+    min-width: 0;
+  }
+}
+
